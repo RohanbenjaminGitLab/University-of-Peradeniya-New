@@ -1,5 +1,5 @@
 import { useState } from "react";
-import lecturer from "../assets/Sir.jpg";
+import lecturer from "../assets/S.baskaran.png";
 import { FaEnvelope, FaPhoneAlt, FaAward, FaTimes } from "react-icons/fa";
 
 export default function About() {
@@ -18,21 +18,14 @@ export default function About() {
   const awards = [
     {
       title:
-        "Commonwealth Scholarship - Indian Council for Cultural Relations, Government of India",
-      year: "2007 – 2010",
+        "Liaoning Government Postgraduate Fellowship for Doctoral Degree - awarded through a nomination by Liaoning University, China.",
+      year: "2010",
     },
     {
       title:
-        "Gate Mudliyar A.G. Tillekeratne - Post Graduate Research Fellowship awarded by University of Peradeniya",
-      year: "2000",
+        "Chinese Government Postgraduate Fellowship for Master’s Degree - awarded through a nomination by Faculty of Arts, University of Peradeniya, Sri Lanka.",
+      year: "2010",
     },
-    {
-      title:
-        "Rt. Rev. C.L. Wickramasinghe Prize for the best performance at the final examination in Arts (Political Science) - University of Peradeniya",
-      year: "1996",
-    },
-    { title: "Honorary Citizen of Nebraska - United States of America", year: "2011" },
-    { title: "Honorary Citizen of Lincoln - United States of America", year: "2011" },
   ];
 
   return (
@@ -42,8 +35,8 @@ export default function About() {
       </h1>
 
       <p className="max-w-3xl mx-auto text-gray-600 text-center mb-14">
-        I am Prof. G.D.R.U. Abeyrathne, currently serving as the Head of the
-        Department of Political Science at the University of Peradeniya.
+        I am Dr.S.Baskaran, currently serving as the Head of the
+       Senior Lecturer, Department of Political Science, Faculty of Arts, University of Peradeniya, Sri Lanka
       </p>
 
       {/* MAIN CARD WITH ANIMATED GRADIENT BORDER */}
@@ -56,13 +49,13 @@ export default function About() {
               alt="Lecturer"
               className="w-40 h-40 rounded-full object-cover mb-4 ring-4 ring-indigo-200"
             />
-            <h2 className="text-2xl font-bold text-indigo-700">G.D.R.U. Abeyrathne</h2>
-            <p className="text-gray-500 mb-4">Head, Department of Political Science</p>
+            <h2 className="text-2xl font-bold text-indigo-700">Dr.S.Baskaran</h2>
+            <p className="text-gray-500 mb-4">Senior Lecturer, Department of Political Science, Faculty of Arts</p>
 
             {/* BUTTONS */}
             <div className="flex flex-col gap-3 w-full items-center">
               <a
-                href="mailto:abeyrathne.upul@gmail.com"
+                href="mailto:sa_baskar@yahoo.com"
                 className="flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm hover:bg-indigo-700 transition w-64"
               >
                 <FaEnvelope /> Personal Email
@@ -83,7 +76,7 @@ export default function About() {
               </a>
 
               <a
-                href="tel:+94715359423"
+                href="tel:+94771133247"
                 className="flex items-center justify-center gap-2 px-4 py-2 rounded-xl border border-emerald-600 text-emerald-600 text-sm hover:bg-emerald-50 transition w-64"
               >
                 <FaPhoneAlt /> Mobile Call
@@ -101,8 +94,8 @@ export default function About() {
           {/* RIGHT SIDE */}
           <div className="md:w-2/3 flex flex-col justify-center text-gray-700">
             <p className="mb-3 font-bold text-indigo-700">Current Positions</p>
-            <p className="mb-1 font-semibold">• Head – Department of Political Science<br></br>(2021 – Present)</p>
-            <p className="font-semibold">• Professor of Political Science – University of Peradeniya <br></br>(24 November 2016 – Present)</p>
+            <p className="mb-1 font-semibold">• Senior Lecturer, Department of Political Science, Faculty of Arts</p>
+            <p className="font-semibold">• Senior Lecturer Political Science – University of Peradeniya</p>
           </div>
         </div>
       </div>

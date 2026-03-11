@@ -8,8 +8,8 @@ import slider3 from "../assets/Student.jpg";
 const slides = [
   {
     image: slider1,
-    title1: "Department of PoliticalScience",
-    title2: "University of Peradeniya.",
+    title1: "Department of Political Science",
+    title2: "University of Peradeniya",
     desc: "Explore politics, governance and global studies",
   },
   {
@@ -26,7 +26,6 @@ const slides = [
   },
 ];
 
-// Text Animation
 const SplitText = ({ text }) => (
   <motion.span
     initial="hidden"
@@ -42,10 +41,10 @@ const SplitText = ({ text }) => (
       <motion.span
         key={i}
         variants={{
-          hidden: { y: 30, opacity: 0 },
+          hidden: { y: 20, opacity: 0 },
           visible: { y: 0, opacity: 1 },
         }}
-        transition={{ duration: 0.5 }}
+        transition={{ duration: 0.4 }}
         className="inline-block"
       >
         {char === " " ? "\u00A0" : char}
@@ -60,13 +59,14 @@ export default function HeroSlider() {
   useEffect(() => {
     const timer = setInterval(() => {
       setIndex((prev) => (prev + 1) % slides.length);
-    }, 4000);
+    }, 4500);
     return () => clearInterval(timer);
   }, []);
 
   return (
-    <div className="relative h-[80vh] overflow-hidden mt-16">
-      {/* Background Images */}
+    <div className="relative h-[65vh] md:h-[85vh] overflow-hidden mt-16">
+      
+      {/* Images */}
       {slides.map((slide, i) => (
         <img
           key={i}
@@ -78,26 +78,30 @@ export default function HeroSlider() {
       ))}
 
       {/* Overlay */}
-      <div className="absolute inset-0 bg-black/50 flex items-center px-6 md:px-32 text-white">
+      <div className="absolute inset-0 bg-gradient-to-r from-indigo-900/70 via-purple-900/60 to-black/70 flex items-center px-6 md:px-32 text-white">
+
         <AnimatePresence mode="wait">
           <motion.div
             key={index}
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -40 }}
-            transition={{ duration: 0.8 }}
+            exit={{ opacity: 0, y: -30 }}
+            transition={{ duration: 0.7 }}
           >
-            <h1 className="text-2xl md:text-5xl font-bold leading-tight">
+            <h1 className="text-xl sm:text-3xl md:text-5xl font-bold leading-tight">
               <SplitText text={slides[index].title1} />
               <br />
               <SplitText text={slides[index].title2} />
             </h1>
 
-            <p className="mt-4 text-lg">
+            <p className="mt-4 text-sm sm:text-base md:text-lg text-gray-200 max-w-xl">
               {slides[index].desc}
             </p>
+
+          
           </motion.div>
         </AnimatePresence>
+
       </div>
     </div>
   );
